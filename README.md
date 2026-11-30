@@ -3,7 +3,7 @@
 
 # Hi 👋, I'm Muhammad Saqib
 
-### Frontend Developer | Full Stack Enthusiast | React Native Developer
+<h3 align="center">Building Modern Web & Mobile Applications | Full Stack Development</h3>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+Modern+Web+Applications;Frontend+Developer+%7C+React+%26+Angular;Exploring+Full+Stack+Development;Learning+React+Native+Development" alt="Typing SVG" />
 
